@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-<img alt="image" src="https://github.com/wiki/TakahiroEndo/test/image.png"/>
+![image](https://raw.github.com/wiki/TakahiroEndo/test/image.png)
